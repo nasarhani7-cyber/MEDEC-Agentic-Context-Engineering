@@ -1,0 +1,7 @@
+# Server environment used for job 4336825.
+sglang @ git+https://github.com/sgl-project/sglang.git@3f1694f5e0feb1590c2bc9ee031133fb3edc346a#subdirectory=python
+sglang-kernel==0.4.4+cu129
+torch==2.11.0+cu128
+transformers==5.12.1
+openai==2.6.1
+tiktoken==0.13.0

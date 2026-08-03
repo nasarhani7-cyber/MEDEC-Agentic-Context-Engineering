@@ -1,0 +1,56 @@
+{
+  "slurm_job_id": 4336825,
+  "baseline": {
+    "accuracy": 0.6777003484320557,
+    "correct": 389,
+    "total": 574
+  },
+  "checkpoints": [
+    {
+      "epoch": 1,
+      "step": 500,
+      "validation_accuracy": 0.6742160278745645,
+      "correct": 387,
+      "total": 574,
+      "playbook_bullets": 95,
+      "playbook_tokens": 9871,
+      "helpful_events": 891,
+      "harmful_events": 18
+    },
+    {
+      "epoch": 1,
+      "step": 1000,
+      "validation_accuracy": 0.7020905923344948,
+      "correct": 403,
+      "total": 574,
+      "playbook_bullets": 92,
+      "playbook_tokens": 9769,
+      "helpful_events": 1750,
+      "harmful_events": 45
+    },
+    {
+      "epoch": 1,
+      "step": 1500,
+      "validation_accuracy": 0.7090592334494773,
+      "correct": 407,
+      "total": 574,
+      "playbook_bullets": 89,
+      "playbook_tokens": 9826,
+      "helpful_events": 2998,
+      "harmful_events": 80
+    },
+    {
+      "epoch": 1,
+      "step": 2000,
+      "validation_accuracy": 0.7090592334494773,
+      "correct": 407,
+      "total": 574,
+      "playbook_bullets": 89,
+      "playbook_tokens": 9908,
+      "helpful_events": 4286,
+      "harmful_events": 112
+    }
+  ],
+  "frozen_downstream_playbook": "epoch_1_step_2000_playbook.txt",
+  "note": "The job was configured for five epochs but was stopped after one complete training pass. The downstream evaluations used the epoch-1 step-2000 playbook."
+}

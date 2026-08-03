@@ -1,0 +1,9 @@
+Cluster: University of St Andrews HPC
+Scheduler: SLURM 23.02.6
+Operating system: Linux 5.14, x86_64, glibc 2.34
+CUDA module loaded by the job: 12.6.2
+Python: 3.12.13 for both environments
+GPU allocation: 2 x NVIDIA A100
+Memory: 160 GB
+CPUs: 16
+Wall-time request: 4 days
